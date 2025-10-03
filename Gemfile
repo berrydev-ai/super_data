@@ -18,3 +18,5 @@ group :development, :test do
 end
 
 gem "dotenv", "~> 3.1"
+
+gem "mcp", "~> 0.3.0"
